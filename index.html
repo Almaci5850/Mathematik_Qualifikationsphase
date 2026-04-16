@@ -1,190 +1,52 @@
-<!DOCTYPE html>
-<html lang="de">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Q1 Mathematik Grundkurs</title>
-    <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f7f6;
-            color: #333;
-        }
-        header {
-            background-color: #0056b3;
-            color: white;
-            text-align: center;
-            padding: 2rem 0;
-        }
-        nav {
-            display: flex;
-            justify-content: center;
-            background-color: #004494;
-        }
-        nav button {
-            background: none;
-            border: none;
-            color: white;
-            padding: 15px 25px;
-            cursor: pointer;
-            font-size: 1.1rem;
-            transition: background 0.3s;
-        }
-        nav button:hover, nav button.active {
-            background-color: #003377;
-        }
-        main {
-            max-width: 900px;
-            margin: 2rem auto;
-            background: white;
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-        }
-        .tab-content {
-            display: none;
-        }
-        .tab-content.active {
-            display: block;
-        }
-        h2 {
-            color: #0056b3;
-            border-bottom: 2px solid #eee;
-            padding-bottom: 10px;
-        }
-        ul {
-            list-style-type: square;
-            padding-left: 20px;
-        }
-        li {
-            margin-bottom: 10px;
-        }
-        .topic-card {
-            background: #eef2f5;
-            padding: 15px;
-            margin-bottom: 15px;
-            border-left: 4px solid #0056b3;
-            border-radius: 4px;
-        }
-    </style>
-</head>
-<body>
-
-    <header>
-        <h1>Mathematik Q1 Grundkurs</h1>
-        <p>Materialien, Übersichten und Übungen für unseren Kurs</p>
-    </header>
-
-    <nav>
-        <button class="tab-link active" onclick="openTab('start')">Startseite</button>
-        <button class="tab-link" onclick="openTab('analysis')">Analysis</button>
-        <button class="tab-link" onclick="openTab('geometrie')">Analytische Geometrie</button>
-        <button class="tab-link" onclick="openTab('stochastik')">Stochastik</button>
-    </nav>
-
-    <main>
-        <div id="start" class="tab-content active">
-            <h2>Herzlich Willkommen!</h2>
-            <p>Liebe Schülerinnen und Schüler,</p>
-            <p>auf dieser Website findet ihr alle wichtigen Informationen, Themenübersichten und Materialien für unseren Mathe-Grundkurs in der Q1. Die Inhalte orientieren sich direkt an unserem Kernlehrplan.</p>
-            <p>Wählt im Menü oben einfach das aktuelle Unterrichtsthema aus, um zu den entsprechenden Unterkapiteln zu gelangen.</p>
-            <p>Viel Erfolg beim Lernen!<br>Euer Mathematiklehrer</p>
+<div id="analysis" class="tab-content">
+    <h2>Analysis - Qualifikationsphase</h2>
+    
+    <div class="topic-card">
+        <h3>1. Fortführung der Differentialrechnung</h3>
+        <p>Vertiefung der Ableitungsregeln (Produkt- und Kettenregel) für zusammengesetzte Funktionen.</p>
+        <div class="button-group">
+            <a href="analysis/ableitungsregeln.html" class="sub-link">📖 Erklärung & Theorie</a>
+            <a href="analysis/aufgaben_ableitung.html" class="sub-link tasks">✏️ Übungsaufgaben</a>
+            <a href="material/formelsammlung_diff.pdf" class="sub-link pdf">📄 Formeln (PDF)</a>
         </div>
+    </div>
 
-        <div id="analysis" class="tab-content">
-            <h2>Analysis</h2>
-            <p>In der Analysis beschäftigen wir uns mit der Untersuchung von Funktionen und dem Verständnis von Änderungsraten.</p>
-            
-            <div class="topic-card">
-                <h3>1. Funktionsuntersuchungen</h3>
-                <ul>
-                    <li>Eigenschaften von ganzrationalen Funktionen und Exponentialfunktionen</li>
-                    <li>Wachstums- und Zerfallsvorgänge (begrenzt und unbegrenzt)</li>
-                </ul>
-            </div>
-            <div class="topic-card">
-                <h3>2. Ableitungsregeln</h3>
-                <ul>
-                    <li>Produktregel</li>
-                    <li>Kettenregel</li>
-                </ul>
-            </div>
-            <div class="topic-card">
-                <h3>3. Integralrechnung</h3>
-                <ul>
-                    <li>Stammfunktionen bestimmen</li>
-                    <li>Der Hauptsatz der Differential- und Integralrechnung</li>
-                    <li>Berechnung von orientierten Flächeninhalten</li>
-                </ul>
-            </div>
+    <div class="topic-card">
+        <h3>2. Integralrechnung</h3>
+        <p>Vom Flächeninhalt zur Rekonstruktion von Beständen.</p>
+        <div class="button-group">
+            <a href="analysis/integralrechnung.html" class="sub-link">📖 Der Hauptsatz</a>
+            <a href="analysis/aufgaben_integral.html" class="sub-link tasks">✏️ Training</a>
         </div>
+    </div>
+</div>
 
-        <div id="geometrie" class="tab-content">
-            <h2>Analytische Geometrie</h2>
-            <p>Hier übertragen wir die Geometrie in den dreidimensionalen Raum und nutzen Vektoren.</p>
-
-            <div class="topic-card">
-                <h3>1. Ebenen im Raum</h3>
-                <ul>
-                    <li>Parameterform</li>
-                    <li>Normalenform</li>
-                    <li>Koordinatenform</li>
-                </ul>
-            </div>
-            <div class="topic-card">
-                <h3>2. Lagebeziehungen & Schnittpunkte</h3>
-                <ul>
-                    <li>Lagebeziehungen von Geraden und Ebenen</li>
-                    <li>Berechnung von Schnittpunkten und Schnittwinkeln</li>
-                </ul>
-            </div>
-            <div class="topic-card">
-                <h3>3. Lineare Gleichungssysteme</h3>
-                <ul>
-                    <li>Lösen von LGS ohne und mit digitalen Hilfsmitteln</li>
-                    <li>Interpretation der Lösungsmenge im geometrischen Sachkontext</li>
-                </ul>
-            </div>
-        </div>
-
-        <div id="stochastik" class="tab-content">
-            <h2>Stochastik</h2>
-            <p>Die Mathematik der Daten und des Zufalls. Wir treffen Prognosen unter Unsicherheit.</p>
-
-            <div class="topic-card">
-                <h3>1. Grundlagen</h3>
-                <ul>
-                    <li>Bedingte Wahrscheinlichkeiten</li>
-                    <li>Baumdiagramme und Vierfeldertafeln</li>
-                </ul>
-            </div>
-            <div class="topic-card">
-                <h3>2. Wahrscheinlichkeitsverteilungen</h3>
-                <ul>
-                    <li>Die Binomialverteilung und der Einfluss der Parameter n und p</li>
-                    <li>Erwartungswert, Varianz und Standardabweichung von Zufallsgrößen</li>
-                </ul>
-            </div>
-        </div>
-    </main>
-
-    <script>
-        function openTab(tabId) {
-            // Alle Inhalte ausblenden
-            const contents = document.querySelectorAll('.tab-content');
-            contents.forEach(content => content.classList.remove('active'));
-
-            // Alle Buttons zurücksetzen
-            const buttons = document.querySelectorAll('.tab-link');
-            buttons.forEach(button => button.classList.remove('active'));
-
-            // Geklickten Tab einblenden und Button markieren
-            document.getElementById(tabId).classList.add('active');
-            event.currentTarget.classList.add('active');
-        }
-    </script>
-</body>
-</html>
+<style>
+    .button-group {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 15px;
+    }
+    .sub-link {
+        text-decoration: none;
+        padding: 8px 15px;
+        border-radius: 5px;
+        font-size: 0.9rem;
+        background-color: #e0e0e0;
+        color: #333;
+        transition: 0.2s;
+        border: 1px solid #ccc;
+    }
+    .sub-link:hover {
+        background-color: #d0d0d0;
+    }
+    .sub-link.tasks {
+        background-color: #d4edda; /* Grünlich für Aufgaben */
+        border-color: #c3e6cb;
+    }
+    .sub-link.pdf {
+        background-color: #fff3cd; /* Gelblich für PDFs */
+        border-color: #ffeeba;
+    }
+</style>
